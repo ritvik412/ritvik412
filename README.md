@@ -1,6 +1,8 @@
 ## Hi there ! I'm Ritvik Shrivastava👋
 A final-year Computer Science student specializing in AI/ML, driven by the challenge of transforming raw data into intelligent solutions. My work sits at the intersection of theoretical machine learning and applied engineering—whether building vision pipelines that decode athletic performance or designing frontend-backend application for movie search and user reviews.
 
+- **Open source contribution @HuggingFace (OpenEnv)**: https://github.com/huggingface/OpenEnv/pull/1034
+- **```1st Place``` @AMD Reinforcement Learning Hackathon IITDelhi 2026**: https://github.com/kamalenoch/IITD_Feb26_RL_MINESWEEPER
 
 ## 🛠️ TECH STACK
 
